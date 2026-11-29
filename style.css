@@ -12,8 +12,8 @@ Bootstrap Variables Override
 
     /* Replace the main body font from your UI Kit */
    
-  --bs-body-font-family: 'Road Rage', Verdana, sans-serif;
-  --bs-font-sans-serif: 'Road Rage', Verdana, sans-serif;
+  --bs-body-font-family: 'Road Rage', sans-serif;
+  --bs-font-sans-serif: 'Road Rage', sans-serif;
 
  }
  
